@@ -1,0 +1,7 @@
+/* Small circular thumbnails for the grid */
+.menu-thumb {
+	width: 90px; /* adjust as needed: 80, 100, 140, etc. */
+	height: 90px;
+	object-fit: cover; /* crop to fill the circle nicely */
+}
+
